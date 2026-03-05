@@ -2,7 +2,11 @@
 deteksi fake gps dengan android
 
 2️⃣ Persiapan Project Android di GitHub Codespaces
+Langkah 3: Buat Gradle Wrapper
 
+Di Codespace terminal:
+
+gradle wrapper
 absensi-fakegps/
  └─ app/
      └─ src/main/java/com/yourname/absensi/MainActivity.kt
